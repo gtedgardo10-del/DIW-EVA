@@ -3,87 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Introduccion al mundo</title>
+    <title>Introducción al mundo</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Inicio</h1>
+        <div class="container">
+            <h1>Inicio</h1>
+        </div>
     </header>
 
-    <main>
+    <main class="container my-4 p-4 rounded shadow">
         <p>Desarrollada para la televisión por Frank Darabont a partir de la obra gráfica de Robert Kirkman, Tony Moore y Charlie Adlard, esta producción de AMC se emitió entre el 31 de octubre de 2010 y el 20 de noviembre de 2022, sumando 11 temporadas y 177 episodios distribuidos globalmente por plataformas como Disney+ y Netflix.</p>
         <p>A lo largo de sus 11 temporadas, la historia explora la degradación ética y psicológica de sus personajes ante la constante escasez, obligándolos a enfrentarse no solo a hordas de muertos vivientes, sino a despiadados grupos rivales con visiones radicales de orden, demostrando que en un mundo en ruinas, el verdadero monstruo suele ser el instinto de supervivencia desmedido.</p>
 
         <hr>
 
-        <h2>Personajes Mas Queridos</h2>
-        <table border="1">
-            <thead>
-                <tr>
-                    <th>Personaje</th>
-                    <th>Actor/Actriz</th>
-                    <th>Rol / Descripción</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Rick Grimes</td>
-                    <td>Andrew Lincoln</td>
-                    <td>Líder del grupo y exsheriff</td>
-                </tr>
-                <tr>
-                    <td>Daryl Dixon</td>
-                    <td>Norman Reedus</td>
-                    <td>Rastreador y experto en ballesta</td>
-                </tr>
-                <tr>
-                    <td>Michonne</td>
-                    <td>Danai Gurira</td>
-                    <td>Superviviente hábil con la katana</td>
-                </tr>
-                <tr>
-                    <td>Maggie Rhee</td>
-                    <td>Lauren Cohan</td>
-                    <td>Líder de la colonia Hilltop</td>
-                </tr>
-                <tr>
-                    <td>Carl Grimes</td>
-                    <td>Chandler Riggs</td>
-                    <td>Hijo de Rick; madura y lucha por no perder su humanidad en el apocalipsis</td>
-                </tr>
-                <tr>
-                    <td>Glenn Rhee</td>
-                    <td>Steven Yeun</td>
-                    <td>Explorador del grupo, reconocido por su agilidad, valentía y compasión</td>
-                </tr>
-                <tr>
-                    <td>Negan Smith</td>
-                    <td>Jeffrey Dean Morgan</td>
-                    <td>Líder carismático y despiadado de los Salvadores, portador del bate "Lucille"</td>
-                </tr>
-                <tr>
-                    <td>Judith Grimes</td>
-                    <td>Cailey Fleming</td>
-                    <td>Hija de Rick criada en el nuevo mundo; valiente y hábil con la espada y el revólver</td>
-                </tr>
-                <tr>
-                    <td>Carol Peletier</td>
-                    <td>Melissa McBride</td>
-                    <td>Superviviente formidable y estratega clave; pasa de ser tímida a una de las combatientes más letales</td>
-                </tr>
-                <tr>
-                    <td>Paul "Jesús" Rovia</td>
-                    <td>Tom Payne</td>
-                    <td>Explorador y diplomático de Hilltop; hábil en combate cuerpo a cuerpo y artes marciales</td>
-                </tr>
-            </tbody>
-        </table>
+        <h2>Personajes Más Queridos</h2>
+        <div class="table-responsive mt-3">
+            <table class="table table-dark table-striped table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>Personaje</th>
+                        <th>Actor/Actriz</th>
+                        <th>Rol / Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rick Grimes</td>
+                        <td>Andrew Lincoln</td>
+                        <td>Líder del grupo y exsheriff</td>
+                    </tr>
+                    <tr>
+                        <td>Daryl Dixon</td>
+                        <td>Norman Reedus</td>
+                        <td>Rastreador y experto en ballesta</td>
+                    </tr>
+                    <tr>
+                        <td>Michonne</td>
+                        <td>Danai Gurira</td>
+                        <td>Superviviente hábil con la katana</td>
+                    </tr>
+                    <tr>
+                        <td>Maggie Rhee</td>
+                        <td>Lauren Cohan</td>
+                        <td>Líder de la colonia Hilltop</td>
+                    </tr>
+                    <tr>
+                        <td>Carl Grimes</td>
+                        <td>Chandler Riggs</td>
+                        <td>Hijo de Rick; madura y lucha por no perder su humanidad en el apocalipsis</td>
+                    </tr>
+                    <tr>
+                        <td>Glenn Rhee</td>
+                        <td>Steven Yeun</td>
+                        <td>Explorador del grupo, reconocido por su agilidad, valentía y compasión</td>
+                    </tr>
+                    <tr>
+                        <td>Negan Smith</td>
+                        <td>Jeffrey Dean Morgan</td>
+                        <td>Líder carismático y despiadado de los Salvadores, portador del bate "Lucille"</td>
+                    </tr>
+                    <tr>
+                        <td>Judith Grimes</td>
+                        <td>Cailey Fleming</td>
+                        <td>Hija de Rick criada en el nuevo mundo; valiente y hábil con la espada y el revólver</td>
+                    </tr>
+                    <tr>
+                        <td>Carol Peletier</td>
+                        <td>Melissa McBride</td>
+                        <td>Superviviente formidable y estratega clave; pasa de ser tímida a una de las combatientes más letales</td>
+                    </tr>
+                    <tr>
+                        <td>Paul "Jesús" Rovia</td>
+                        <td>Tom Payne</td>
+                        <td>Explorador y diplomático de Hilltop; hábil en combate cuerpo a cuerpo y artes marciales</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <br><br>
         <hr>
+
         <h2>Todas las temporadas</h2>
-        <ol>
+        <ol class="mt-3">
             <li>Temporada 1 (2010)</li>
             <li>Temporada 2 (2011-2012)</li>
             <li>Temporada 3 (2012-2013)</li>
@@ -97,33 +103,35 @@
             <li>Temporada 11 (2021-2022)</li>
         </ol>
 
-        <label for="selectTemporada">Consulta detalles de una temporada:</label>
-        <select id="selectTemporada">
-            <option value="">-- Selecciona una temporada --</option>
-            <option value="1">Temporada 1</option>
-            <option value="2">Temporada 2</option>
-            <option value="3">Temporada 3</option>
-            <option value="4">Temporada 4</option>
-            <option value="5">Temporada 5</option>
-            <option value="6">Temporada 6</option>
-            <option value="7">Temporada 7</option>
-            <option value="8">Temporada 8</option>
-            <option value="9">Temporada 9</option>
-            <option value="10">Temporada 10</option>
-            <option value="11">Temporada 11</option>
-        </select>
-        <ul id="listaDetalles"></ul>
+        <div class="my-4">
+            <label for="selectTemporada" class="form-label">Consulta detalles de una temporada:</label>
+            <select id="selectTemporada" class="form-select">
+                <option value="">-- Selecciona una temporada --</option>
+                <option value="1">Temporada 1</option>
+                <option value="2">Temporada 2</option>
+                <option value="3">Temporada 3</option>
+                <option value="4">Temporada 4</option>
+                <option value="5">Temporada 5</option>
+                <option value="6">Temporada 6</option>
+                <option value="7">Temporada 7</option>
+                <option value="8">Temporada 8</option>
+                <option value="9">Temporada 9</option>
+                <option value="10">Temporada 10</option>
+                <option value="11">Temporada 11</option>
+            </select>
+            <ul id="listaDetalles" class="mt-3"></ul>
+        </div>
 
         <hr>
         <nav>
-            <ul>
-                <li><a href="index.html">Volver a la página principal</a></li>
-                <li><a href="personaje_favorito.html">¿Personaje favorito? ¡Cuéntanos!</a></li>
+            <ul class="nav justify-content-center gap-2">
+                <li class="nav-item"><a class="btn" href="index.html">Volver a la página principal</a></li>
+                <li class="nav-item"><a class="btn" href="personaje_favorito.html">¿Personaje favorito? ¡Cuéntanos!</a></li>
             </ul>
         </nav>
-
     </main>
 
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>
