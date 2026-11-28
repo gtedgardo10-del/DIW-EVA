@@ -4,32 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Walking Dead</title>
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>The Walking Dead</h1>
-        <p><b>The Walking Dead</b> es una serie dramática y de terror posapocalíptica que sigue a Rick Grimes y a un grupo de supervivientes en un mundo invadido por zombis ("caminantes"), donde la verdadera lucha por reconstruir la sociedad y conservar la moral demuestra que la mayor amenaza casi siempre proviene de los propios vivos.</p>
+        <div class="container">
+            <h1>The Walking Dead</h1>
+            <p><b>The Walking Dead</b> es una serie dramática y de terror posapocalíptica que sigue a Rick Grimes y a un grupo de supervivientes en un mundo invadido por zombis ("caminantes"), donde la verdadera lucha por reconstruir la sociedad y conservar la moral demuestra que la mayor amenaza casi siempre proviene de los propios vivos.</p>
+        </div>
     </header>
 
-    <hr>
+    <main class="container my-4 p-4 rounded shadow">
+        <div class="row g-4 align-items-center mb-4">
+            <div class="col-md-5 text-center">
+                <img src="https://m.media-amazon.com/images/S/pv-target-images/3528562199fe6e53656461163c837a3a0c40641e11f068919d7d37d93354affe.jpg" alt="Portada de TWD" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-7">
+                <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+                    <iframe src="https://www.youtube.com/embed/R1v0uFms68U?si=6mKFYKzF0EKy3h86" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
 
-    <main>
-        <img src="https://m.media-amazon.com/images/S/pv-target-images/3528562199fe6e53656461163c837a3a0c40641e11f068919d7d37d93354affe.jpg" alt="Portada de TWD" height=150px width=auto>
-        <iframe width=auto height=150 src="https://www.youtube.com/embed/R1v0uFms68U?si=6mKFYKzF0EKy3h86" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen alt="video de muestra"></iframe>
+        <div class="text-center my-3">
+            <button id="btnDato" class="btn btn-danger">Ver dato curioso de la serie</button>
+            <p id="textoDato" class="mt-3 fst-italic"></p>
+        </div>
 
-        <button id="btnDato">Ver dato curioso de la serie</button>
-        <p id="textoDato"></p>
+        <hr>
 
-        <p><b>A continuación un indice de navegación para que puedas descubrir el maravilloso mundo de The Walking Dead (TWD)</b></p>
+        <p class="text-center"><b>A continuación un índice de navegación para que puedas descubrir el maravilloso mundo de The Walking Dead (TWD)</b></p>
         <nav>
-            <ul>
-                <li><a href="inicio.html">Introduccion al mundo</a></li>
-                <li><a href="personaje_favorito.html">¿Personaje favorito? Cuentanos!</a></li>
+            <ul class="nav justify-content-center gap-2">
+                <li class="nav-item"><a class="btn" href="inicio.html">Introducción al mundo</a></li>
+                <li class="nav-item"><a class="btn" href="personaje_favorito.html">¿Personaje favorito? ¡Cuéntanos!</a></li>
             </ul>
         </nav>
     </main>
 
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>
